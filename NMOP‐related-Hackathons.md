@@ -1,0 +1,17 @@
+
+# IETF#119 Hackathons
+
+* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/119/hackathon#validate-configured-subscription-yang-push-publisher-implementations) ([Slides](https://github.com/IETF-Hackathon/ietf119-project-presentations/blob/main/ietf-119-hackathon-validate-yang-push-publisher.pdf))
+* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/119/hackathon#antagonist-anomaly-tagging-on-historical-data) ([Slides](https://github.com/IETF-Hackathon/ietf119-project-presentations/blob/main/ietf-119-hackathon-semantic-metadata-annotation-and-lifecyanomaly-detection.pdf))
+
+# IETF#120 Hackathons
+
+* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/120/hackathon#validate-configured-subscription-yang-push-publisher-implementations) (Slides)
+* [Implement find relationship solution with Augmented-by list in ietf-yang-library](https://wiki.ietf.org/en/meeting/120/hackathon#implement-find-relationship-solution-with-augmented-by-list-in-ietf-yang-library) (Slides)
+* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/120/hackathon#antagonist-anomaly-tagging-on-historical-data) (Slides)
+* [Digital Map for ISIS and OSPF](https://wiki.ietf.org/en/meeting/120/hackathon#digital-map-for-isis-and-ospf) (Slides)
+
+
+# Useful Links
+
+* [Hackathon Report Template](https://github.com/ietf-wg-nmop/Misc/blob/main/Hackathons/report-template.md)
