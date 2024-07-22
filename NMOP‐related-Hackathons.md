@@ -6,10 +6,10 @@
 
 # IETF#120 Hackathons
 
-* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/120/hackathon#validate-configured-subscription-yang-push-publisher-implementations) (Slides)
-* [Implement find relationship solution with Augmented-by list in ietf-yang-library](https://wiki.ietf.org/en/meeting/120/hackathon#implement-find-relationship-solution-with-augmented-by-list-in-ietf-yang-library) (Slides)
-* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/120/hackathon#antagonist-anomaly-tagging-on-historical-data) (Slides)
-* [Digital Map for ISIS and OSPF](https://wiki.ietf.org/en/meeting/120/hackathon#digital-map-for-isis-and-ospf) (Slides)
+* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/120/hackathon#validate-configured-subscription-yang-push-publisher-implementations) ([Slides](https://datatracker.ietf.org/meeting/120/materials/slides-120-hackathon-sessd-validate-configured-subscription-yang-push-publisher-implementations))
+* [Implement find relationship solution with Augmented-by list in ietf-yang-library](https://wiki.ietf.org/en/meeting/120/hackathon#implement-find-relationship-solution-with-augmented-by-list-in-ietf-yang-library) ([Slides](https://datatracker.ietf.org/meeting/120/materials/slides-120-hackathon-sessd-implementation-of-augmentedby-addition-into-ietf-yang-library))
+* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/120/hackathon#antagonist-anomaly-tagging-on-historical-data) ([Slides](https://datatracker.ietf.org/meeting/120/materials/slides-120-hackathon-sessd-antagonist-anomaly-tagging-on-historical-data))
+* [Digital Map for ISIS and OSPF](https://wiki.ietf.org/en/meeting/120/hackathon#digital-map-for-isis-and-ospf) ([Slides](https://datatracker.ietf.org/meeting/120/materials/slides-120-hackathon-sessd-digital-map-hackathon))
 
 
 # Useful Links
