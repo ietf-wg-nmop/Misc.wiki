@@ -1,7 +1,9 @@
 # IETF#121 Hackathons
 
 * [IETF TE Topology Graphical Display](https://wiki.ietf.org/en/meeting/121/hackathon#ietf-te-topology-graphical-display) (Slides)
-* tbc
+* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/121/hackathon#validate-configured-subscription-yang-push-publisher-implementations) (Slides)
+* [YANG-Push to Message Broker Integration](https://wiki.ietf.org/en/meeting/121/hackathon#yang-push-to-message-broker-integration) (Slides)
+* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/121/hackathon#antagonist-anomaly-tagging-on-historical-data) (Slides)
 
 # IETF#120 Hackathons
 
