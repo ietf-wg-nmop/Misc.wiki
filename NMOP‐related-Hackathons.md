@@ -1,9 +1,11 @@
 # IETF#121 Hackathons
 
-* [IETF TE Topology Graphical Display](https://wiki.ietf.org/en/meeting/121/hackathon#ietf-te-topology-graphical-display) (Slides)
-* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/121/hackathon#validate-configured-subscription-yang-push-publisher-implementations) (Slides)
+* [IETF TE Topology Graphical Display](https://wiki.ietf.org/en/meeting/121/hackathon#ietf-te-topology-graphical-display) ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-ietf-te-topology-graphical-display-00))
+* Digital Map for OSPF and IS-IS ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-digital-map-for-isis-and-ospf-01))
+* [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/121/hackathon#validate-configured-subscription-yang-push-publisher-implementations) ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-validate-configured-subscription-yang-push-publisher-implementations-00))
 * [YANG-Push to Message Broker Integration](https://wiki.ietf.org/en/meeting/121/hackathon#yang-push-to-message-broker-integration) (Slides)
-* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/121/hackathon#antagonist-anomaly-tagging-on-historical-data) (Slides)
+* [Antagonist (ANomaly TAGging ON hISTorical data)](https://wiki.ietf.org/en/meeting/121/hackathon#antagonist-anomaly-tagging-on-historical-data) ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-antagonist-01))
+* YANG2RDF ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-yang-2-rdf-01))
 
 # IETF#120 Hackathons
 
