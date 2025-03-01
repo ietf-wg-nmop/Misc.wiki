@@ -1,3 +1,10 @@
+# IETF#122 Hackathons
+
+*  [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/122/hackathon#validate-configured-subscription-yang-push-publisher-implementations) (Slides)
+* [YANG Configuration Instance Data To Knowledge Graph](https://wiki.ietf.org/en/meeting/122/hackathon#yang-configuration-instance-data-to-knowledge-graph) (Slides)
+* [SIMAP for SRv6 and Linking Topology to External Data](https://wiki.ietf.org/en/meeting/122/hackathon#simap-for-srv6-and-linking-topology-to-external-data)
+* [On the Use of YANG Provenance Signatures](https://wiki.ietf.org/en/meeting/122/hackathon#on-the-use-of-yang-provenance-signatures) (Slides)
+
 # IETF#121 Hackathons
 
 * [IETF TE Topology Graphical Display](https://wiki.ietf.org/en/meeting/121/hackathon#ietf-te-topology-graphical-display) ([Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-ietf-te-topology-graphical-display-00))
