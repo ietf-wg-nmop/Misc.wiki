@@ -4,6 +4,7 @@
 * [YANG Configuration Instance Data To Knowledge Graph](https://wiki.ietf.org/en/meeting/122/hackathon#yang-configuration-instance-data-to-knowledge-graph) (Slides)
 * [SIMAP for SRv6 and Linking Topology to External Data](https://wiki.ietf.org/en/meeting/122/hackathon#simap-for-srv6-and-linking-topology-to-external-data) (Slides)
 * [On the Use of YANG Provenance Signatures](https://wiki.ietf.org/en/meeting/122/hackathon#on-the-use-of-yang-provenance-signatures) (Slides)
+* [YANG Configuration Instance Data To Knowledge Graph](https://wiki.ietf.org/en/meeting/122/hackathon#yang-configuration-instance-data-to-knowledge-graph) (Slides)
 
 # IETF#121 Hackathons
 
