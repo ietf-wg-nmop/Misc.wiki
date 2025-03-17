@@ -1,7 +1,6 @@
 # IETF#122 Hackathons
 
 *  [Validate Configured Subscription YANG-Push Publisher Implementations](https://wiki.ietf.org/en/meeting/122/hackathon#validate-configured-subscription-yang-push-publisher-implementations) ([Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-hackathon-sessd-validate-configured-subscription-yang-push-publisher-implementations-00))
-* [YANG Configuration Instance Data To Knowledge Graph](https://wiki.ietf.org/en/meeting/122/hackathon#yang-configuration-instance-data-to-knowledge-graph) (Slides)
 * [SIMAP for SRv6 and Linking Topology to External Data](https://wiki.ietf.org/en/meeting/122/hackathon#simap-for-srv6-and-linking-topology-to-external-data) ([Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-hackathon-sessd-simap-hackathon-122-00))
 * [On the Use of YANG Provenance Signatures](https://wiki.ietf.org/en/meeting/122/hackathon#on-the-use-of-yang-provenance-signatures) ([Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-hackathon-sessd-on-the-use-of-yang-provenance-signatures-01))
 * [YANG Configuration Instance Data To Knowledge Graph/Transforming Network Data to RDF using RML](https://wiki.ietf.org/en/meeting/122/hackathon#yang-configuration-instance-data-to-knowledge-graph) ([Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-hackathon-sessd-transforming-network-data-to-rdf-using-rml-rdf-mapping-language-00))
